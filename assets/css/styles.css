@@ -56,10 +56,11 @@ header.nav{position:sticky;top:0;z-index:80;backdrop-filter:blur(14px);backgroun
 /* capa */
 .hero{min-height:88vh;display:flex;align-items:center;border-bottom:1px solid var(--line);overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background:radial-gradient(58% 70% at 78% 42%,rgba(35,159,125,.20),transparent 70%),radial-gradient(46% 60% at 12% 82%,rgba(11,72,215,.20),transparent 72%)}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:start;position:relative;z-index:1;width:100%}
-.hero-grid>div:last-child{align-self:start;margin-top:clamp(24px,5vh,72px)}
-@media(max-width:960px){.hero-grid>div:last-child{margin-top:8px}}
-@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.hero{min-height:auto;padding:92px 0 72px}}
+.hero-grid{display:block;position:relative;z-index:1;width:100%}
+.hero-grid>div:first-child{max-width:920px}
+.hero-grid>div:last-child{margin-top:clamp(40px,6vw,84px);display:flex;justify-content:center}
+.hero{padding-top:96px;padding-bottom:clamp(56px,7vw,96px)}
+@media(max-width:960px){.hero{min-height:auto;padding-top:92px}.hero-grid>div:last-child{margin-top:clamp(28px,8vw,48px)}}
 .hero h1{font-size:clamp(2.2rem,5.2vw,3.9rem);font-weight:700;margin-bottom:26px}
 .pair{display:flex;align-items:center;gap:16px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mist);margin-bottom:30px;flex-wrap:wrap}
 .pair span.x{color:var(--emerald)}
