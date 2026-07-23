@@ -1,0 +1,11 @@
+Colocar aqui as três fotografias da equipa, com estes nomes exactos:
+
+  felippe.jpg
+  caturna.jpg
+  osanai.jpg
+
+Recomendado: retrato vertical, proporção 4:5, lado maior 1200 px, JPG optimizado (<300 KB).
+São as mesmas fotografias utilizadas na proposta da JJ Teixeira.
+
+Enquanto os ficheiros não existirem, o site mostra automaticamente
+um monograma (FC / LC / FO) no lugar da fotografia — não quebra nada.

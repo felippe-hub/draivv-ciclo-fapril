@@ -1,0 +1,11 @@
+{
+  "name": "draivv-ciclo-fapril",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proposta comercial Draivv para a Ciclo Fapril, S.A. — site estático, sem build.",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000"
+  },
+  "license": "UNLICENSED"
+}
